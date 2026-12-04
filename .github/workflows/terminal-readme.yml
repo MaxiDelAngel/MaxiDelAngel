@@ -24,6 +24,8 @@ jobs:
         env:
           GH_USERNAME: ${{ github.repository_owner }}
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          WORK_GH_USERNAME: MaximilianoDelAngel
+          WORK_GH_TOKEN: ${{ secrets.WORK_GH_TOKEN }}
         run: node scripts/generate-terminal.js
 
       - name: Commit y push si hubo cambios

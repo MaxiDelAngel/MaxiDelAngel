@@ -7,9 +7,13 @@
 import fs from "node:fs";
 
 const USERNAME = process.env.GH_USERNAME;
-const TOKEN = process.env.GH_TOKEN;
 
-if (!USERNAME || !TOKEN) {
+const ACCOUNTS = [
+  { login: process.env.GH_USERNAME, token: process.env.GH_TOKEN },
+  { login: process.env.WORK_GH_USERNAME, token: process.env.WORK_GH_TOKEN },
+].filter((a) => a.login && a.token);
+
+if (!USERNAME || !process.env.GH_TOKEN) {
   console.error("Faltan GH_USERNAME o GH_TOKEN en el entorno");
   process.exit(1);
 }
@@ -28,18 +32,29 @@ const query = `
   }
 `;
 
-async function fetchStats() {
+async function fetchStats({ login, token }) {
   const res = await fetch("https://api.github.com/graphql", {
     method: "POST",
     headers: {
-      Authorization: `bearer ${TOKEN}`,
+      Authorization: `bearer ${token}`,
       "Content-Type": "application/json",
     },
-    body: JSON.stringify({ query, variables: { login: USERNAME } }),
+    body: JSON.stringify({ query, variables: { login } }),
   });
   const json = await res.json();
-  if (json.errors) throw new Error(JSON.stringify(json.errors));
+  if (json.errors) throw new Error(`${login}: ${JSON.stringify(json.errors)}`);
   return json.data.user;
+}
+
+async function fetchCombinedStats() {
+  const users = await Promise.all(ACCOUNTS.map(fetchStats));
+  const sum = (fn) => users.reduce((total, u) => total + fn(u), 0);
+
+  return {
+    repos: users.flatMap((u) => u.repositories.nodes),
+    repoCount: sum((u) => u.repositories.totalCount),
+    contributions: sum((u) => u.contributionsCollection.contributionCalendar.totalContributions),
+  };
 }
 
 function topLanguage(repos) {
@@ -186,10 +201,8 @@ const GREEN = "#39d353"; // output normal
 const AMBER = "#e3b341"; // CTA
 
 async function main() {
-  const user = await fetchStats();
-  const repos = user.repositories.nodes;
+  const { repos, repoCount, contributions } = await fetchCombinedStats();
   const totalStars = repos.reduce((sum, r) => sum + r.stargazerCount, 0);
-  const contributions = user.contributionsCollection.contributionCalendar.totalContributions;
   const year = new Date().getFullYear();
 
   const screens = [
@@ -198,7 +211,7 @@ async function main() {
         { text: "mdao@github:~$ whoami", color: BLUE },
         { text: USERNAME, color: GREEN },
         { text: "mdao@github:~$ cat stats.txt", color: BLUE },
-        { text: `Repos    : ${user.repositories.totalCount}`, color: GREEN },
+        { text: `Repos    : ${repoCount}`, color: GREEN },
         { text: `Stars    : ${totalStars}`, color: GREEN },
         { text: `Top Lang : ${topLanguage(repos)}`, color: GREEN },
         { text: `Commits ${year} : ${contributions}`, color: GREEN },
