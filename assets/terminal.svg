@@ -16,121 +16,121 @@
   <text x="280" y="24" font-family="'Fira Code', Consolas, monospace" font-size="12" fill="#8b949e" text-anchor="middle">MaxiDelAngel@github: ~</text>
   
     <g opacity="0">
-      <animate attributeName="opacity" keyTimes="0.0000;0.0108;0.0130;0.3658;0.3680;1.0000" values="0;0;1;1;0;0" dur="23.085s" begin="0s" repeatCount="indefinite" />
+      <animate attributeName="opacity" keyTimes="0.0000;0.0108;0.0130;0.3671;0.3692;1.0000" values="0;0;1;1;0;0" dur="23.130s" begin="0s" repeatCount="indefinite" />
       
       <clipPath id="clip-0-0">
         <rect x="20" y="36" width="0" height="20">
-          <animate attributeName="width" keyTimes="0.0000;0.0130;0.0539;0.3658;0.3680;1.0000" values="0;0;176.4;176.4;0;0" dur="23.085s" begin="0s" repeatCount="indefinite" />
+          <animate attributeName="width" keyTimes="0.0000;0.0130;0.0538;0.3671;0.3692;1.0000" values="0;0;176.4;176.4;0;0" dur="23.130s" begin="0s" repeatCount="indefinite" />
         </rect>
       </clipPath>
       <text x="20" y="50" font-family="'Fira Code', Consolas, monospace" font-size="14" fill="#58a6ff" filter="url(#glow)" clip-path="url(#clip-0-0)">mdao@github:~$ whoami</text>
 
       <clipPath id="clip-0-1">
         <rect x="20" y="58" width="0" height="20">
-          <animate attributeName="width" keyTimes="0.0000;0.0604;0.0838;0.3658;0.3680;1.0000" values="0;0;100.80000000000001;100.80000000000001;0;0" dur="23.085s" begin="0s" repeatCount="indefinite" />
+          <animate attributeName="width" keyTimes="0.0000;0.0603;0.0837;0.3671;0.3692;1.0000" values="0;0;100.80000000000001;100.80000000000001;0;0" dur="23.130s" begin="0s" repeatCount="indefinite" />
         </rect>
       </clipPath>
       <text x="20" y="72" font-family="'Fira Code', Consolas, monospace" font-size="14" fill="#39d353" filter="url(#glow)" clip-path="url(#clip-0-1)">MaxiDelAngel</text>
 
       <clipPath id="clip-0-2">
         <rect x="20" y="80" width="0" height="20">
-          <animate attributeName="width" keyTimes="0.0000;0.0903;0.1449;0.3658;0.3680;1.0000" values="0;0;235.20000000000002;235.20000000000002;0;0" dur="23.085s" begin="0s" repeatCount="indefinite" />
+          <animate attributeName="width" keyTimes="0.0000;0.0901;0.1446;0.3671;0.3692;1.0000" values="0;0;235.20000000000002;235.20000000000002;0;0" dur="23.130s" begin="0s" repeatCount="indefinite" />
         </rect>
       </clipPath>
       <text x="20" y="94" font-family="'Fira Code', Consolas, monospace" font-size="14" fill="#58a6ff" filter="url(#glow)" clip-path="url(#clip-0-2)">mdao@github:~$ cat stats.txt</text>
 
       <clipPath id="clip-0-3">
         <rect x="20" y="102" width="0" height="20">
-          <animate attributeName="width" keyTimes="0.0000;0.1514;0.1767;0.3658;0.3680;1.0000" values="0;0;109.2;109.2;0;0" dur="23.085s" begin="0s" repeatCount="indefinite" />
+          <animate attributeName="width" keyTimes="0.0000;0.1511;0.1764;0.3671;0.3692;1.0000" values="0;0;109.2;109.2;0;0" dur="23.130s" begin="0s" repeatCount="indefinite" />
         </rect>
       </clipPath>
       <text x="20" y="116" font-family="'Fira Code', Consolas, monospace" font-size="14" fill="#39d353" filter="url(#glow)" clip-path="url(#clip-0-3)">Repos    : 48</text>
 
       <clipPath id="clip-0-4">
         <rect x="20" y="124" width="0" height="20">
-          <animate attributeName="width" keyTimes="0.0000;0.1832;0.2066;0.3658;0.3680;1.0000" values="0;0;100.80000000000001;100.80000000000001;0;0" dur="23.085s" begin="0s" repeatCount="indefinite" />
+          <animate attributeName="width" keyTimes="0.0000;0.1829;0.2062;0.3671;0.3692;1.0000" values="0;0;100.80000000000001;100.80000000000001;0;0" dur="23.130s" begin="0s" repeatCount="indefinite" />
         </rect>
       </clipPath>
       <text x="20" y="138" font-family="'Fira Code', Consolas, monospace" font-size="14" fill="#39d353" filter="url(#glow)" clip-path="url(#clip-0-4)">Stars    : 3</text>
 
       <clipPath id="clip-0-5">
         <rect x="20" y="146" width="0" height="20">
-          <animate attributeName="width" keyTimes="0.0000;0.2131;0.2463;0.3658;0.3680;1.0000" values="0;0;142.8;142.8;0;0" dur="23.085s" begin="0s" repeatCount="indefinite" />
+          <animate attributeName="width" keyTimes="0.0000;0.2127;0.2458;0.3671;0.3692;1.0000" values="0;0;142.8;142.8;0;0" dur="23.130s" begin="0s" repeatCount="indefinite" />
         </rect>
       </clipPath>
       <text x="20" y="160" font-family="'Fira Code', Consolas, monospace" font-size="14" fill="#39d353" filter="url(#glow)" clip-path="url(#clip-0-5)">Top Lang : Kotlin</text>
 
       <clipPath id="clip-0-6">
         <rect x="20" y="168" width="0" height="20">
-          <animate attributeName="width" keyTimes="0.0000;0.2528;0.2878;0.3658;0.3680;1.0000" values="0;0;151.20000000000002;151.20000000000002;0;0" dur="23.085s" begin="0s" repeatCount="indefinite" />
+          <animate attributeName="width" keyTimes="0.0000;0.2523;0.2892;0.3671;0.3692;1.0000" values="0;0;159.6;159.6;0;0" dur="23.130s" begin="0s" repeatCount="indefinite" />
         </rect>
       </clipPath>
-      <text x="20" y="182" font-family="'Fira Code', Consolas, monospace" font-size="14" fill="#39d353" filter="url(#glow)" clip-path="url(#clip-0-6)">Commits 2026 : 999</text>
-      <rect x="174.20000000000002" y="168" width="8" height="18" fill="#39d353">
-        <animate attributeName="opacity" values="1;0;1" dur="1s" begin="6.645s" repeatCount="indefinite" />
+      <text x="20" y="182" font-family="'Fira Code', Consolas, monospace" font-size="14" fill="#39d353" filter="url(#glow)" clip-path="url(#clip-0-6)">Commits 2026 : 1007</text>
+      <rect x="182.6" y="168" width="8" height="18" fill="#39d353">
+        <animate attributeName="opacity" values="1;0;1" dur="1s" begin="6.690s" repeatCount="indefinite" />
       </rect>
     </g>
 
     <g opacity="0">
-      <animate attributeName="opacity" keyTimes="0.0000;0.3810;0.3831;0.7262;0.7284;1.0000" values="0;0;1;1;0;0" dur="23.085s" begin="0s" repeatCount="indefinite" />
+      <animate attributeName="opacity" keyTimes="0.0000;0.3822;0.3843;0.7268;0.7289;1.0000" values="0;0;1;1;0;0" dur="23.130s" begin="0s" repeatCount="indefinite" />
       
       <clipPath id="clip-1-0">
         <rect x="20" y="36" width="0" height="20">
-          <animate attributeName="width" keyTimes="0.0000;0.3831;0.4455;0.7262;0.7284;1.0000" values="0;0;268.8;268.8;0;0" dur="23.085s" begin="0s" repeatCount="indefinite" />
+          <animate attributeName="width" keyTimes="0.0000;0.3843;0.4466;0.7268;0.7289;1.0000" values="0;0;268.8;268.8;0;0" dur="23.130s" begin="0s" repeatCount="indefinite" />
         </rect>
       </clipPath>
       <text x="20" y="50" font-family="'Fira Code', Consolas, monospace" font-size="14" fill="#58a6ff" filter="url(#glow)" clip-path="url(#clip-1-0)">mdao@github:~$ cat currently.txt</text>
 
       <clipPath id="clip-1-1">
         <rect x="20" y="58" width="0" height="20">
-          <animate attributeName="width" keyTimes="0.0000;0.4520;0.5144;0.7262;0.7284;1.0000" values="0;0;268.8;268.8;0;0" dur="23.085s" begin="0s" repeatCount="indefinite" />
+          <animate attributeName="width" keyTimes="0.0000;0.4531;0.5153;0.7268;0.7289;1.0000" values="0;0;268.8;268.8;0;0" dur="23.130s" begin="0s" repeatCount="indefinite" />
         </rect>
       </clipPath>
       <text x="20" y="72" font-family="'Fira Code', Consolas, monospace" font-size="14" fill="#39d353" filter="url(#glow)" clip-path="url(#clip-1-1)">&gt; Building web &amp; mobile products</text>
 
       <clipPath id="clip-1-2">
         <rect x="20" y="80" width="0" height="20">
-          <animate attributeName="width" keyTimes="0.0000;0.5209;0.5833;0.7262;0.7284;1.0000" values="0;0;268.8;268.8;0;0" dur="23.085s" begin="0s" repeatCount="indefinite" />
+          <animate attributeName="width" keyTimes="0.0000;0.5218;0.5841;0.7268;0.7289;1.0000" values="0;0;268.8;268.8;0;0" dur="23.130s" begin="0s" repeatCount="indefinite" />
         </rect>
       </clipPath>
       <text x="20" y="94" font-family="'Fira Code', Consolas, monospace" font-size="14" fill="#39d353" filter="url(#glow)" clip-path="url(#clip-1-2)">&gt; React / React Native / Node.js</text>
 
       <clipPath id="clip-1-3">
         <rect x="20" y="102" width="0" height="20">
-          <animate attributeName="width" keyTimes="0.0000;0.5898;0.6483;0.7262;0.7284;1.0000" values="0;0;252;252;0;0" dur="23.085s" begin="0s" repeatCount="indefinite" />
+          <animate attributeName="width" keyTimes="0.0000;0.5906;0.6489;0.7268;0.7289;1.0000" values="0;0;252;252;0;0" dur="23.130s" begin="0s" repeatCount="indefinite" />
         </rect>
       </clipPath>
       <text x="20" y="116" font-family="'Fira Code', Consolas, monospace" font-size="14" fill="#39d353" filter="url(#glow)" clip-path="url(#clip-1-3)">&gt; Shipping AI-powered features</text>
       <rect x="275" y="102" width="8" height="18" fill="#39d353">
-        <animate attributeName="opacity" values="1;0;1" dur="1s" begin="14.965s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="1;0;1" dur="1s" begin="15.010s" repeatCount="indefinite" />
       </rect>
     </g>
 
     <g opacity="0">
-      <animate attributeName="opacity" keyTimes="0.0000;0.7414;0.7436;0.9827;0.9848;1.0000" values="0;0;1;1;0;0" dur="23.085s" begin="0s" repeatCount="indefinite" />
+      <animate attributeName="opacity" keyTimes="0.0000;0.7419;0.7441;0.9827;0.9849;1.0000" values="0;0;1;1;0;0" dur="23.130s" begin="0s" repeatCount="indefinite" />
       
       <clipPath id="clip-2-0">
         <rect x="20" y="36" width="0" height="20">
-          <animate attributeName="width" keyTimes="0.0000;0.7436;0.7962;0.9827;0.9848;1.0000" values="0;0;226.8;226.8;0;0" dur="23.085s" begin="0s" repeatCount="indefinite" />
+          <animate attributeName="width" keyTimes="0.0000;0.7441;0.7966;0.9827;0.9849;1.0000" values="0;0;226.8;226.8;0;0" dur="23.130s" begin="0s" repeatCount="indefinite" />
         </rect>
       </clipPath>
       <text x="20" y="50" font-family="'Fira Code', Consolas, monospace" font-size="14" fill="#58a6ff" filter="url(#glow)" clip-path="url(#clip-2-0)">mdao@github:~$ echo $STATUS</text>
 
       <clipPath id="clip-2-1">
         <rect x="20" y="58" width="0" height="20">
-          <animate attributeName="width" keyTimes="0.0000;0.8027;0.8729;0.9827;0.9848;1.0000" values="0;0;302.40000000000003;302.40000000000003;0;0" dur="23.085s" begin="0s" repeatCount="indefinite" />
+          <animate attributeName="width" keyTimes="0.0000;0.8031;0.8731;0.9827;0.9849;1.0000" values="0;0;302.40000000000003;302.40000000000003;0;0" dur="23.130s" begin="0s" repeatCount="indefinite" />
         </rect>
       </clipPath>
       <text x="20" y="72" font-family="'Fira Code', Consolas, monospace" font-size="14" fill="#e3b341" filter="url(#glow)" clip-path="url(#clip-2-1)">Want to make your project a reality?</text>
 
       <clipPath id="clip-2-2">
         <rect x="20" y="80" width="0" height="20">
-          <animate attributeName="width" keyTimes="0.0000;0.8794;0.9047;0.9827;0.9848;1.0000" values="0;0;109.2;109.2;0;0" dur="23.085s" begin="0s" repeatCount="indefinite" />
+          <animate attributeName="width" keyTimes="0.0000;0.8796;0.9049;0.9827;0.9849;1.0000" values="0;0;109.2;109.2;0;0" dur="23.130s" begin="0s" repeatCount="indefinite" />
         </rect>
       </clipPath>
       <text x="20" y="94" font-family="'Fira Code', Consolas, monospace" font-size="14" fill="#e3b341" filter="url(#glow)" clip-path="url(#clip-2-2)">Contact me :)</text>
       <rect x="132.2" y="80" width="8" height="18" fill="#39d353">
-        <animate attributeName="opacity" values="1;0;1" dur="1s" begin="20.885s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="1;0;1" dur="1s" begin="20.930s" repeatCount="indefinite" />
       </rect>
     </g>
 </svg>
